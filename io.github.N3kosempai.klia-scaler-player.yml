@@ -18,6 +18,6 @@ modules:
       - cp -a share/. /app/share/
     sources:
       - type: archive
-        url: https://github.com/N3koSempai/klia-scaler-player/releases/download/v1.8.0/klia-scaler-player-1.8.0-x86_64.tar.gz
-        sha256: 12c8236a026630202b64e60c5fd5cc693f139d43f3c053c1b897c5ad3af4bb87
+        url: https://github.com/N3koSempai/klia-scaler-player/releases/download/v1.9.0/klia-scaler-player-1.9.0-x86_64.tar.gz
+        sha256: a61d85fe790622b5dac7a05c6e726f8aba704150231892a931d02ea3436c8749
         strip-components: 0
